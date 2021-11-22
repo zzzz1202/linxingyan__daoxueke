@@ -30,7 +30,7 @@ $schema: Dialog
   人物列表:
     - 姓名: 李泉老师
       地址: https://static.cleword.cn/images/g9WbFxioZypu4x__LSON6.png
-
+     #待补充老师
 
     - 姓名: 大乾
       方向: right
@@ -46,9 +46,12 @@ $schema: Dialog
 
   
   内容:
-    
+    - 发言:
+        谁: 小淘
+        说:
+          - 
     - 大纲:
-        标题: 1.数字化带来的变迁
+        标题: 1.什么是连锁经营管理师？
         等级: 1
     - 发言:
         谁: 林丽
