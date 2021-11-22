@@ -202,7 +202,12 @@ $schema: Dialog
         标题: 2.2获取认证和补贴福利
         等级: 2
     
-    
+    - 发言:
+          谁: 小淘
+          说:
+            - 当你完成全部学习，就可以去申请考试了，通过就可以有证书哦。
+    - 图片:
+        地址: https://static.cleword.cn/uploads/162cc699/7zJBEtXdzYunad_KbMGvF.webp.png
     - 发言:
         谁: 李泉老师
         说: 
