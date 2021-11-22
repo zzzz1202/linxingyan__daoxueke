@@ -209,11 +209,16 @@ $schema: Dialog
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/7zJBEtXdzYunad_KbMGvF.webp.png
     - 发言:
-        谁: 李泉老师
+        谁: 大乾
         说: 
-          - 首先是**服务空间**的变化，通常传统的门店的服务流程通常包括：进店、选品、制作、交付、离店共五个步骤。
+          - 这个是全网可以查到的吗？
     
-    
+    - 发言:
+          谁: 小淘
+          说:
+            - 当然啦，证书由人社部和阿里巴巴共同认证，在“技能人才评价证书全国联网查询”官网可查。
+    - 图片:
+        地址: https://static.cleword.cn/uploads/162cc699/dQ7vCAyDEEsRxUevHovFK.webp.png        
     - 发言:
         谁: 林丽
         说:
