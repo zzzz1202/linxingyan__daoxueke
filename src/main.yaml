@@ -18,7 +18,8 @@ $schema: Slideshow
 
       - 图文:
           文本: |
-            ####欢迎来到**数字化店长转型赋能训练营**~
+            ####欢迎来到
+            ####数字化店长转型赋能训练营~
 
           图片: https://static.cleword.cn/uploads/162cc699/rsnJujlXIy-FXWXi7Lw1y.webp.jpg
       - 文本: |
@@ -32,15 +33,15 @@ $schema: Slideshow
           图片: https://static.cleword.cn/uploads/162cc699/rsnJujlXIy-FXWXi7Lw1y.webp.jpg
 
       - 文本: |
-          ##连锁经营管理师是做什么的？
+          ##连锁经营管理师是什么？
           ##我学了有什么用呢？
           ##难不难呀？
-          ......
+          ##......
 
       - 图文:
           文本: 
             |
-            ####别急，让小淘我一个一个慢慢回答~
+            ####别急，让小淘我一个个慢慢回答~
 
           图片: https://static.cleword.cn/uploads/162cc699/rsnJujlXIy-FXWXi7Lw1y.webp.jpg
       - 跳转: 03主课堂
