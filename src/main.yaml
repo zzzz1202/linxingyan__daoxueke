@@ -20,8 +20,12 @@ $schema: Slideshow
           文本: |
             ####欢迎来到
             ####数字化店长转型赋能训练营~
+            <点击屏幕进入下一页>
 
           图片: https://static.cleword.cn/uploads/162cc699/d84MVDRIVR0Q9XGbF3amj.webp.jpg
+      
+      
+      
       - 文本: |
           ##你是谁？
       
