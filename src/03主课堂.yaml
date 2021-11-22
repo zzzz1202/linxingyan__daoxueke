@@ -238,10 +238,9 @@ $schema: Dialog
           
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/mMba-54v7z-VSu-A0-pE6.webp.png
-    - 发言:
-        谁: 大乾
-        说:
-          - 那除了餐饮门店，其他行业不需要后厨吧？
+    - 单选:
+        选项:
+          - 太好了，
     
     
     - 发言:
