@@ -202,7 +202,7 @@ $schema: Dialog
     - 发言:
           谁: 小淘
           说:
-            - 当你完成全部学习，就可以去申请考试了，通过就可以有证书哦。
+            - 当你完成全部学习，就可以去申请考试了，通过就可以获得证书哦。
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/T0I8k_V37N9ifXRlebU-A.webp.png
     - 发言:
