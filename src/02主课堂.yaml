@@ -228,6 +228,8 @@ $schema: Dialog
           谁: 小淘
           说:
             - 这个不用担心，课程会配备专门的**学习社群**，并且采用**三官督学制**，更好的帮你答疑解惑！
+    - 图片:
+        地址: https://static.cleword.cn/uploads/162cc699/pAKaUCV8IhnLe5wG5aGio.webp.png
     
     - 大纲:
         标题: 4. 这门课课获得什么？
