@@ -1,0 +1,97 @@
+$schema: Dialog
+
+对话:
+  标题: 主课堂
+  
+  大纲列表:
+
+    - 标题: 1. 连锁经营管理师是什么？
+      等级: 1  
+    - 标题: 2. 连锁经营管理师有哪些课程？
+      等级: 1
+    - 标题: 2.1 课程安排
+      等级: 2
+    - 标题: 2.2 课程特点
+      等级: 2  
+    - 标题: 3. 谁会和你一起学习？
+      等级: 1
+    - 标题: 4. 连锁经营管理师学了有什么用？
+      等级: 1
+    - 标题: 4.1 掌握门店经营能力
+      等级: 2
+    - 标题: 4.2 获取认证和补贴福利
+      等级: 2
+    - 标题: 5. 如何开始学习？
+      等级: 1
+   
+    
+  
+
+      
+  人物列表:
+    - 姓名: 李泉老师
+      地址: https://static.cleword.cn/uploads/162cc699/WqCOzIg96elFd_l2Kb87m.webp.png
+     
+    - 姓名: 王鹏老师
+      地址: https://static.cleword.cn/uploads/162cc699/5ufiIEyXzkWZWryGOdoZy.webp.png
+    
+    - 姓名: 罗慧老师
+      地址: https://static.cleword.cn/uploads/162cc699/jq5l_NCZYXGlB5NhUt1hO.webp.png
+    - 姓名: 林峰老师
+      地址: https://static.cleword.cn/uploads/162cc699/HNWRX5qp6uz5vmJ7bEVl-.webp.png
+    - 姓名: 大乾
+      方向: right
+      地址: https://static.cleword.cn/uploads/162cc699/EWUCukUPwFmbVhUvqC1do.webp.png
+
+    - 姓名: 林丽
+      方向: right
+      地址: https://static.cleword.cn/uploads/162cc699/u_T8wPc7vO_7xDT58JNWc.webp.png
+    - 姓名: 小淘
+    
+      地址: https://static.cleword.cn/uploads/162cc699/M6jFk4BXiAIE2Y-DlcxU6.webp.jpg
+    
+
+  
+  内容:
+    - 发言:
+        谁: 小淘
+        说:
+          - 在正式开始前，小淘想先给你介绍两个小伙伴，他们也是本次训练营的学员。
+          - 将会和你一同完成学习，让我们来看看他们都是谁吧~
+    - 旁白: 点击头像查看人物介绍
+          
+    - 人物简介:
+   
+      - 链接: https://static.cleword.cn/uploads/162cc699/AM47QVgDYHEpBBw_p7twX.webp.png
+        姓名: 大乾
+        标题: 餐饮店店长
+        简介: 性格内敛
+        详情: |
+            正在经营的餐饮店但是收益不好，员工效率低，希望在此获得解决办法。
+  
+      - 链接: https://static.cleword.cn/uploads/162cc699/RU1W6rS-iBny_8AkbyD_Q.webp.png
+        姓名: 林丽
+        标题: 职业院校在校生
+        简介: 性格活泼
+        详情: |
+            想要提升自己,对连锁经营感兴趣，技多不压身，想考证并期望将来从事该行业。
+    - 发言:
+        谁: 大乾
+        说:
+          - 大家好，我是大乾，我现在经营着一家餐饮店，不过效益很不好。
+          - 听说这门课对门店运营有帮助，我就来了，希望能和大家共同成长进步。
+    - 发言:
+        谁: 林丽
+        说:
+          - hello~我是丽丽，这个连锁经营管理师和门店店长有什么关系呀，为什么是数字店长训练营呢？
+    
+    
+    - 单选:
+        选项:
+        - 同问！
+    - 发言:
+        谁: 小淘
+        说:
+          - 想必这也是很多学员刚开始学习时的困惑，这里小淘就给大家好好解释下。  
+        
+   
