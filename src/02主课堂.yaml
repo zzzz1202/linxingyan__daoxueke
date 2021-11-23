@@ -249,7 +249,11 @@ $schema: Dialog
     
 
 
-
+    - 发言:
+          谁: 小淘
+          说:
+            - 由于时间关系，我们就不一一介绍了，到正式学习的时候，再请老师和你打招呼吧。
+            - 除此之外，还有两个小伙伴会陪你一起学习闯关，我们来认识一下吧。
     - 人物简介:
    
       - 链接: https://static.cleword.cn/uploads/162cc699/AM47QVgDYHEpBBw_p7twX.webp.png
