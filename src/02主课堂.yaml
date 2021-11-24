@@ -86,7 +86,7 @@ $schema: Dialog
         说:
           - 哈哈哈，也可以这么理解。
           - 而且认证不仅可以作为你能力的证明，还可以获得很多的好处和补贴！
-
+#技能大赛例子
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/G1vP3CoABw-HvnjtPiCGZ.webp.png
           
@@ -118,6 +118,7 @@ $schema: Dialog
           谁: 小淘
           说:
             - 我们的课程分为两个模块，分别从**思维**和**能力**两个模块来进行学习。
+  #课程安排          
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/Sw_PKE7mNHiHOJgfgIVyp.webp.png
     - 大纲:
@@ -228,6 +229,7 @@ $schema: Dialog
           谁: 小淘
           说:
             - 这个不用担心，课程会配备专门的**学习社群**，并且采用**三官督学制**，更好的帮你答疑解惑！
+    #三官督学
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/pAKaUCV8IhnLe5wG5aGio.webp.png
     - 发言:
@@ -342,6 +344,7 @@ $schema: Dialog
     
           - 当然，现在线下实体零售店面和线上电商平台一体化加强，产业升级必然会带来企业人才需求变化。
           - 现在成为一名好店长已经不仅仅需要具备**传统门店的运营能力**，还需要具备很多数字化时代的技能。
+    #店长新技能
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/8g3jWElk3ttJdIM1dZRzk.webp.png
     
@@ -391,6 +394,7 @@ $schema: Dialog
           说:
             
             - 当你完成全部学习，就可以去申请考试，通过就能获得证书了。
+    #证书申请流程
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/T0I8k_V37N9ifXRlebU-A.webp.png
     - 发言:
@@ -402,6 +406,7 @@ $schema: Dialog
           谁: 小淘
           说:
             - 当然啦，证书由人社部和阿里巴巴共同认证，在“技能人才评价证书全国联网查询”官网可查。
+    #证书图片
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/dQ7vCAyDEEsRxUevHovFK.webp.png        
     - 发言:
@@ -421,7 +426,7 @@ $schema: Dialog
         谁: 小淘
         说:
           - 以浙江省为例，向获得证书的企业职工发放技能提升补贴，补贴标准如下。
-          
+    #补贴标准      
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/mMba-54v7z-VSu-A0-pE6.webp.png
     
