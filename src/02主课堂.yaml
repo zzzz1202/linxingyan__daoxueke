@@ -118,7 +118,7 @@ $schema: Dialog
           谁: 小淘
           说:
             - 我们的课程分为两个模块，分别从**思维**和**能力**两个模块来进行学习。
-  #课程安排          
+  #课程安排待替换          
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/Sw_PKE7mNHiHOJgfgIVyp.webp.png
     - 大纲:
