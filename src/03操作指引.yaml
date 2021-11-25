@@ -48,7 +48,7 @@ $schema: Slideshow
         
       - 换行:
 
-#截替换最新图片
+
       - 图片:
           路径: https://static.cleword.cn/uploads/162cc699/GbuT-tjcpud3Ht98wRJu_.webp.png
           尺寸: 5 # 范围1~7
