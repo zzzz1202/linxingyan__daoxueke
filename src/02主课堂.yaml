@@ -88,7 +88,7 @@ $schema: Dialog
           - 而且认证不仅可以作为你能力的证明，还可以获得很多的好处和补贴！
 #技能大赛例子
     - 图片:
-        地址: https://static.cleword.cn/uploads/162cc699/G1vP3CoABw-HvnjtPiCGZ.webp.png
+        地址: https://static.cleword.cn/uploads/162cc699/2ZaonF6aK7KZ-H_qhARLa.webp.png
           
     - 单选:
         选项:
@@ -100,7 +100,7 @@ $schema: Dialog
           - 想要掌握一门技能哪能这么快呀，太速成的东西根基都是不稳的哦。   
           - 连锁经营管理师共设四个等级，分别为四级/中级工、三级/高级工、二级/技师、一级/高级技师。
           - 目前我们的课程是数字化店长初级班，你不仅可以夯实**传统店长能力**，还能**建立数字化思维，为成为数字化店长打好基础哦**~
-    #学习地图
+    #学习地图代替换
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/g7uQO14lvJYzxKrbiGD70.webp.png
     - 发言:
