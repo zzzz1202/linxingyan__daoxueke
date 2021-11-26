@@ -100,9 +100,9 @@ $schema: Dialog
           - 想要掌握一门技能哪能这么快呀，太速成的东西根基都是不稳的哦。   
           - 连锁经营管理师共设四个等级，分别为四级/中级工、三级/高级工、二级/技师、一级/高级技师。
           - 目前我们的课程是数字化店长初级班，你不仅可以夯实**传统店长能力**，还能**建立数字化思维，为成为数字化店长打好基础哦**~
-    #学习地图代替换
+    #学习地图
     - 图片:
-        地址: https://static.cleword.cn/uploads/162cc699/g7uQO14lvJYzxKrbiGD70.webp.png
+        地址: https://static.cleword.cn/uploads/162cc699/h4G00Dk-Lub6VsiA6EKfp.webp.png
     - 发言:
         谁: 小淘
         说:
@@ -118,9 +118,9 @@ $schema: Dialog
           谁: 小淘
           说:
             - 我们的课程分为两个模块，分别从**思维**和**能力**两个模块来进行学习。
-  #课程安排待替换          
+  #课程安排        
     - 图片:
-        地址: https://static.cleword.cn/uploads/162cc699/Sw_PKE7mNHiHOJgfgIVyp.webp.png
+        地址: https://static.cleword.cn/uploads/162cc699/jSyWa7YgOPI1IiJm1qeBO.webp.png
     - 大纲:
         标题: 2.1 课程安排
         等级: 2
