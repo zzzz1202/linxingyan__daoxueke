@@ -398,9 +398,9 @@ $schema: Dialog
           说:
             
             - 当你完成全部学习，就可以去申请考试，通过就能获得证书了。
-    #证书申请流程待替换
+    #证书申请流程
     - 图片:
-        地址: https://static.cleword.cn/uploads/162cc699/T0I8k_V37N9ifXRlebU-A.webp.png
+        地址: https://static.cleword.cn/uploads/162cc699/JjW1V-alR5sIPGsX2rczu.webp.png
     - 发言:
         谁: 大乾
         说: 
