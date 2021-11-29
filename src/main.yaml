@@ -31,12 +31,12 @@ $schema: Slideshow
       
       - 图文:
           文本: |
-            ###连锁经营管理师到底是什么？🧐
+            ###连锁经营管理师是什么？🧐
       #待替换     
           图片: https://static.cleword.cn/uploads/162cc699/4fkCEIiWI4DNNMBPUFWBJ.webp.png
       - 图文:
           文本: |
-            ###学了能获得什么方法和技能？📈
+            ###能获得什么方法和技能？📈
            
           图片: https://static.cleword.cn/uploads/162cc699/sYIDlNygQeqVQvhaC-feO.webp.png
       #待替换
@@ -51,5 +51,6 @@ $schema: Slideshow
       - 文本: 
             |
             ##现在就让我们开始了解吧~💃
+      - 调用: 01过渡
 
          
