@@ -326,7 +326,7 @@ $schema: Dialog
     - 发言:
           谁: 小淘
           说:
-            - 当你完成全部学习，就可以去申请考试，通过就能获得证书了。
+            - 当你完成全部学习，就可以在饿了么平台申请考试，通过就能获得阿里巴巴企业证书了。
     #证书申请流程
     - 图片:
         地址: https://static.cleword.cn/uploads/42914e11/tOt6pan77IC8RswyUlb_Q.webp.png
