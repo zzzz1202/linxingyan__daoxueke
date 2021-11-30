@@ -340,9 +340,9 @@ $schema: Dialog
     #证书申请流程
     - 图片:
         地址: https://static.cleword.cn/uploads/42914e11/tOt6pan77IC8RswyUlb_Q.webp.png
-    - 发言:
-        谁: 大乾
-        说: 
+    
+    - 单选:
+        选项:
           - 嘿嘿，感觉马上就能有证了！
     
     - 发言:
@@ -354,9 +354,9 @@ $schema: Dialog
     #证书图片
     - 图片:
         地址: https://static.cleword.cn/uploads/42914e11/wSlGeIKAeEstqZf-s72WO.webp.png      
-    - 发言:
-        谁: 林丽
-        说:
+    
+    - 单选:
+        选项:
           - 刚才提到的【拿证可获得补贴】，就是这个证吗？
 
     - 发言:
